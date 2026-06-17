@@ -1,0 +1,161 @@
+﻿namespace MentorMatch.Forms
+{
+    partial class MentorRatingsForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MentorRatingsForm));
+            btnBack = new Button();
+            label2 = new Label();
+            label1 = new Label();
+            lblTitle = new Label();
+            pictureBox2 = new PictureBox();
+            dgvRatings = new DataGridView();
+            label3 = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvRatings).BeginInit();
+            SuspendLayout();
+            // 
+            // btnBack
+            // 
+            btnBack.BackColor = Color.FromArgb(255, 250, 246);
+            btnBack.FlatStyle = FlatStyle.Flat;
+            btnBack.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBack.Location = new Point(355, 491);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(198, 32);
+            btnBack.TabIndex = 55;
+            btnBack.Text = "← Go to previous page";
+            btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += btnBack_Click;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.Navy;
+            label2.Location = new Point(258, 91);
+            label2.Name = "label2";
+            label2.Size = new Size(339, 25);
+            label2.TabIndex = 54;
+            label2.Text = "Junior-Senior Academic Buddy System";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Segoe UI", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(255, 128, 0);
+            label1.Location = new Point(434, 29);
+            label1.Name = "label1";
+            label1.Size = new Size(166, 62);
+            label1.TabIndex = 53;
+            label1.Text = "Match";
+            // 
+            // lblTitle
+            // 
+            lblTitle.AutoSize = true;
+            lblTitle.BackColor = Color.Transparent;
+            lblTitle.Font = new Font("Segoe UI", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitle.ForeColor = Color.FromArgb(0, 0, 64);
+            lblTitle.Location = new Point(258, 29);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(191, 62);
+            lblTitle.TabIndex = 52;
+            lblTitle.Text = "Mentor";
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(645, 29);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(307, 183);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 51;
+            pictureBox2.TabStop = false;
+            // 
+            // dgvRatings
+            // 
+            dgvRatings.AllowUserToAddRows = false;
+            dgvRatings.AllowUserToDeleteRows = false;
+            dgvRatings.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvRatings.Location = new Point(30, 248);
+            dgvRatings.Name = "dgvRatings";
+            dgvRatings.ReadOnly = true;
+            dgvRatings.RowHeadersWidth = 51;
+            dgvRatings.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvRatings.Size = new Size(890, 226);
+            dgvRatings.TabIndex = 50;
+            // 
+            // label3
+            // 
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.FromArgb(0, 0, 64);
+            label3.Location = new Point(30, 167);
+            label3.Margin = new Padding(0);
+            label3.Name = "label3";
+            label3.Size = new Size(419, 62);
+            label3.TabIndex = 49;
+            label3.Text = "Ratings And Feedback";
+            // 
+            // MentorRatingsForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(255, 250, 246);
+            ClientSize = new Size(982, 553);
+            Controls.Add(btnBack);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Controls.Add(lblTitle);
+            Controls.Add(pictureBox2);
+            Controls.Add(dgvRatings);
+            Controls.Add(label3);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            Name = "MentorRatingsForm";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Mentor Ratings";
+            Load += MentorRatingsForm_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvRatings).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Button btnBack;
+        private Label label2;
+        private Label label1;
+        private Label lblTitle;
+        private PictureBox pictureBox2;
+        private DataGridView dgvRatings;
+        private Label label3;
+    }
+}
